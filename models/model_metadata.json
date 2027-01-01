@@ -1,0 +1,95 @@
+{
+  "selected_features": [
+    "age_years",
+    "gender",
+    "height",
+    "weight",
+    "bmi",
+    "cholesterol",
+    "gluc",
+    "alco"
+  ],
+  "best_systolic_model": "XGBoost",
+  "best_diastolic_model": "Linear Regression",
+  "best_classifier_model": "ANN (MLP)",
+  "regression_results": [
+    {
+      "Target": "Systolic",
+      "Model": "Linear Regression",
+      "MAE": 11.458,
+      "RMSE": 15.342
+    },
+    {
+      "Target": "Systolic",
+      "Model": "Random Forest",
+      "MAE": 11.497,
+      "RMSE": 15.402
+    },
+    {
+      "Target": "Systolic",
+      "Model": "XGBoost",
+      "MAE": 11.442,
+      "RMSE": 15.322
+    },
+    {
+      "Target": "Systolic",
+      "Model": "ANN (MLP)",
+      "MAE": 11.476,
+      "RMSE": 15.351
+    },
+    {
+      "Target": "Diastolic",
+      "Model": "Linear Regression",
+      "MAE": 6.497,
+      "RMSE": 8.89
+    },
+    {
+      "Target": "Diastolic",
+      "Model": "Random Forest",
+      "MAE": 6.526,
+      "RMSE": 8.907
+    },
+    {
+      "Target": "Diastolic",
+      "Model": "XGBoost",
+      "MAE": 6.5,
+      "RMSE": 8.871
+    },
+    {
+      "Target": "Diastolic",
+      "Model": "ANN (MLP)",
+      "MAE": 6.528,
+      "RMSE": 8.889
+    }
+  ],
+  "classification_results": [
+    {
+      "Model": "Logistic Regression",
+      "Accuracy": 0.6612,
+      "Precision": 0.5049,
+      "Recall": 0.6193,
+      "F1": 0.5562
+    },
+    {
+      "Model": "Random Forest",
+      "Accuracy": 0.652,
+      "Precision": 0.4942,
+      "Recall": 0.6395,
+      "F1": 0.5576
+    },
+    {
+      "Model": "XGBoost",
+      "Accuracy": 0.651,
+      "Precision": 0.4933,
+      "Recall": 0.6454,
+      "F1": 0.5592
+    },
+    {
+      "Model": "ANN (MLP)",
+      "Accuracy": 0.6508,
+      "Precision": 0.4932,
+      "Recall": 0.6688,
+      "F1": 0.5677
+    }
+  ]
+}
